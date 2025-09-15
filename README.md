@@ -1,1 +1,1 @@
-# laravuegit-js-moeda
+# js-moeda
